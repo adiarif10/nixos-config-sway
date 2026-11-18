@@ -98,6 +98,7 @@
     nil
     nixfmt
     stylua
+    kdePackages.kdenlive
   ];
 
   virtualisation.docker.enable = true;
