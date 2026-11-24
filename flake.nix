@@ -3,6 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable"; # sengaja tanpa follows
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs"; # penting, biar pakai nixpkgs yang sama
@@ -17,6 +18,7 @@
     {
       self,
       nixpkgs,
+      nixpkgs-unstable,
       home-manager,
       noctalia,
       ...
@@ -33,6 +35,12 @@
 
             home-manager.sharedModules = [ noctalia.homeModules.default ];
             home-manager.users.adiarif = import ./home.nix;
+          }
+          # opencode dari unstable (cuma tool ini)
+          {
+            environment.systemPackages = [
+              nixpkgs-unstable.legacyPackages.x86_64-linux.opencode
+            ];
           }
         ];
       };
