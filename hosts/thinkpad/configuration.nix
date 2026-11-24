@@ -99,6 +99,7 @@
     nixfmt
     stylua
     kdePackages.kdenlive
+    opencode
   ];
 
   virtualisation.docker.enable = true;
