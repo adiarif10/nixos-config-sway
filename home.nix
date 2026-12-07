@@ -14,6 +14,7 @@
     fd
     tree-sitter
     zed-editor
+    wpsoffice
 
     #js ts
     bun
