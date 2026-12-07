@@ -99,6 +99,7 @@
     nixfmt
     stylua
     kdePackages.kdenlive
+    fastfetch
   ];
 
   virtualisation.docker.enable = true;
