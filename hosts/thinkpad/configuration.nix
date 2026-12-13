@@ -100,6 +100,7 @@
     stylua
     kdePackages.kdenlive
     fastfetch
+    chromium
   ];
 
   virtualisation.docker.enable = true;
