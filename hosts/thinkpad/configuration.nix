@@ -101,6 +101,7 @@
     kdePackages.kdenlive
     fastfetch
     chromium
+    ffmpeg
   ];
 
   virtualisation.docker.enable = true;
